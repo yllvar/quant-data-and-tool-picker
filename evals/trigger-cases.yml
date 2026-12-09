@@ -1,0 +1,7 @@
+should:
+  - "Free daily price data with delisted tickers?"
+  - "Best maintained Python backtesting library for beginners?"
+  - "Paper-trading broker API for US stocks"
+should_not:
+  - "Write my momentum backtest"
+  - "Connect this broker live now"
